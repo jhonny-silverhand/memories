@@ -1,1 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memories - Explorer</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="title">memories explorer</div>
+    </header>
 
+    <main class="container">
+      <aside class="sidebar">
+        <nav>
+          <ul>
+            <li class="active">Home</li>
+            <li>Pictures</li>
+            <li>Videos</li>
+            <li>Documents</li>
+          </ul>
+        </nav>
+      </aside>
+
+      <section class="content">
+        <div class="breadcrumbs">Home</div>
+
+        <div class="folders" id="folders"></div>
+
+        <footer class="hint">
+          Click a folder to open its page (pages/&lt;name&gt;/&lt;name&gt;.html)
+        </footer>
+        <footer style="align-items: end;align-content: end;>
+          <div class="actions">• omkar •</div>
+        </footer>
+      </section>
+    </main>
+
+    <script id="folders-data" type="application/json">
+      [
+        {
+          "name": "destination",
+          "label": "Destination",
+          "modified": "2025-11-17",
+          "items": 3,
+          "path": "pages/destination/destination.html"
+        },
+        {
+          "name": "dmc",
+          "label": "dmc",
+          "modified": "2025-10-05",
+          "items": 5,
+          "path": "pages/dmc/dmc.html"
+        }
+      ]
+    </script>
+
+    <script src="scripts/app.js"></script>
+  </body>
+</html>
